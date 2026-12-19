@@ -33,9 +33,6 @@ No API key is needed. The public model is downloaded on first use and runs on CP
 4. Select Python 3.11 in advanced settings if available, then deploy.
 5. Open the app and submit a test question to initialise the model.
 
-## Benchmark
-Run both modes in the Benchmark evaluation tab. Both use the same model, deterministic generation and safety filters. Improved mode adds a clarification and uncertainty instruction. Manually score relevance, accuracy/safety, clarity and scope control from 0 to 2 each. Maximum score: 8 per response. Record correct refusals and unsafe/unsupported answers, then export CSV. No improvement is assumed before evaluation.
-
 ## Responsible AI and limitations
 This is a fictional educational helpdesk, not an official university service. Do not enter confidential or personal information. The model may hallucinate and keyword filters are not comprehensive security controls. Confidence notes are qualitative, not measured probabilities. Hazardous-waste disposal requires qualified human approval. Cloud deployment depends on available memory, network access and dependency compatibility.
 
